@@ -6,13 +6,43 @@
 - [Início (português)](https://travelosviagens.com.br/): pacotes, viagens sob medida, passeios, destinos e contato
 - [Español](https://travelosviagens.com.br/es/)
 - [English](https://travelosviagens.com.br/en/)
-- [Cancún Livre](https://travelosviagens.com.br/pacotes/cancun-livre/)
-- [Cancún Essencial](https://travelosviagens.com.br/pacotes/cancun-essencial/)
-- [Cancún Conforto](https://travelosviagens.com.br/pacotes/cancun-conforto/)
-- [Cancún Premium](https://travelosviagens.com.br/pacotes/cancun-premium/)
+- [Cancún Livre](https://travelosviagens.com.br/pacotes/cancun-livre/): 7 noites no Centro de Cancún, voo saindo de Guarulhos e traslado privativo, a partir de R$ 3.645 por pessoa
+- [Cancún Essencial](https://travelosviagens.com.br/pacotes/cancun-essencial/): 5 ou 7 noites em resort all inclusive na Zona Hoteleira, voo e traslado privativo, a partir de R$ 5.172 por pessoa
+- [Cancún Conforto](https://travelosviagens.com.br/pacotes/cancun-conforto/): resort all inclusive com mais estrutura, voo e traslado privativo, a partir de R$ 6.310 por pessoa
+- [Cancún Premium](https://travelosviagens.com.br/pacotes/cancun-premium/): resort all inclusive de alto padrão, voo e traslado privativo, a partir de R$ 7.666 por pessoa
+- [Passeios em Cancún](https://travelosviagens.com.br/passeios/): todos os passeios, com o que inclui e valores
+- [Blog](https://travelosviagens.com.br/blog/): guias de passeios, preços e roteiros
 
 ## Passeios oferecidos
 Chichén Itzá, Cenotes e vila maia, Isla Mujeres de barco, Tulum, Xel-Há e Xcaret, Cozumel, Joyà (Cirque du Soleil), Cobá, Xoximilco, ATV com tirolesa e cenote, Isla Contoy, Río Secreto, Holbox e Punta Mosquito, Coco Bongo, Las Coloradas e Río Lagartos, Akumal e Tulum com tartarugas, Tulum com cenotes e tirolesas, catamarã em Cozumel, lancha na lagoa e barco transparente, nado com tubarão-baleia (junho a setembro) e nado com golfinhos.
+
+## Passeios (páginas)
+- [Chichén Itzá saindo de Cancún](https://travelosviagens.com.br/passeios/chichen-itza/): Dia inteiro até Chichén Itzá, uma das 7 maravilhas do mundo moderno, com parada para banho em cenote e almoço no caminho.
+- [Isla Mujeres de catamarã](https://travelosviagens.com.br/passeios/isla-mujeres-catamara/): Dia de catamarã até Isla Mujeres, com snorkel no recife, tempo livre na Playa Norte e na vila da ilha.
+- [Tulum, cenote e Playa del Carmen](https://travelosviagens.com.br/passeios/tulum-cenote-playa-del-carmen/): As ruínas maias de Tulum, de frente para o mar do Caribe, com banho em cenote e tempo livre na Quinta Avenida de Playa del Carmen.
+- [Parques Xcaret e Xel-Há](https://travelosviagens.com.br/passeios/xcaret-xel-ha/): Os parques mais famosos da Riviera Maya: Xcaret, com natureza, cultura e o show noturno, e Xel-Há, com rio, snorkel e comida e bebida à vontade.
+- [Cozumel de ferry](https://travelosviagens.com.br/passeios/cozumel-ferry-snorkel/): Dia em Cozumel, ilha cercada por um dos maiores sistemas de recifes do mundo, com snorkel em águas transparentes.
+- [Catamarã em Cozumel com El Cielo](https://travelosviagens.com.br/passeios/catamara-cozumel-el-cielo/): Dia de catamarã em Cozumel com snorkel nos recifes e parada em El Cielo, área de água rasa e transparente famosa pelas estrelas-do-mar.
+- [Jungle Tour e barco transparente](https://travelosviagens.com.br/passeios/jungle-tour-lancha-barco-transparente/): Você mesmo pilota uma lancha pela lagoa e pelos manguezais de Cancún até o recife, para snorkel. Ou conhece o fundo do mar em um barco transparente.
+- [Cenotes e vila maia](https://travelosviagens.com.br/passeios/cenotes-vila-maia/): Banho em cenote de água doce e cristalina, com almoço típico em uma comunidade maia.
+- [Tulum, cenotes e tirolesas](https://travelosviagens.com.br/passeios/tulum-cenotes-tirolesas/): Ruínas de Tulum e um circuito de cenotes com tirolesas e saltos na água, em um dia de aventura.
+- [Akumal com tartarugas e Tulum](https://travelosviagens.com.br/passeios/akumal-tartarugas-tulum/): Snorkel com tartarugas marinhas na baía de Akumal e visita às ruínas de Tulum, à beira-mar.
+- [Cobá](https://travelosviagens.com.br/passeios/coba/): Cidade maia no meio da selva, percorrida de bicicleta entre os templos, com parada em cenote.
+- [Holbox e Punta Mosquito](https://travelosviagens.com.br/passeios/holbox-punta-mosquito/): Ilha sem carros, de ruas de areia, com lancha até o banco de areia de Punta Mosquito, em mar raso e turquesa.
+- [Las Coloradas e Río Lagartos](https://travelosviagens.com.br/passeios/las-coloradas-rio-lagartos/): As lagoas cor-de-rosa de Las Coloradas e um passeio de barco pela reserva de Río Lagartos, com flamingos e manguezais.
+- [Isla Contoy](https://travelosviagens.com.br/passeios/isla-contoy/): Ilha-reserva natural desabitada, com praias intocadas e observação de aves, combinada com parada em Isla Mujeres.
+- [Río Secreto](https://travelosviagens.com.br/passeios/rio-secreto/): Trilha guiada por um rio subterrâneo dentro de cavernas, entre estalactites e estalagmites, caminhando e flutuando na água.
+- [ATV, tirolesa e cenote](https://travelosviagens.com.br/passeios/atv-tirolesa-cenote/): Trilha de quadriciclo na selva, tirolesa e banho de cenote em um só passeio.
+- [Xoximilco](https://travelosviagens.com.br/passeios/xoximilco/): Festa mexicana à noite em trajineras coloridas, com mariachi, comida típica e bebida.
+- [Joyà, do Cirque du Soleil](https://travelosviagens.com.br/passeios/joya-cirque-du-soleil/): Espetáculo do Cirque du Soleil em teatro próprio dentro do resort Vidanta, na Riviera Maya, com opção de jantar.
+- [Coco Bongo](https://travelosviagens.com.br/passeios/coco-bongo/): A balada-show mais famosa de Cancún, com acrobatas, música ao vivo e apresentações inspiradas em grandes artistas.
+- [Nado com tubarão-baleia](https://travelosviagens.com.br/passeios/nado-tubarao-baleia/): Na temporada, de junho a setembro, snorkel ao lado do maior peixe do mundo, em mar aberto.
+- [Nado com golfinhos](https://travelosviagens.com.br/passeios/nado-com-golfinhos/): Interação e nado com golfinhos em parque marinho, com instrutores, em Cancún ou Isla Mujeres.
+
+## Guias (blog)
+- [Melhores passeios em Cancún: o guia de quem mora aqui](https://travelosviagens.com.br/blog/melhores-passeios-em-cancun/): Os passeios que mais valem a pena em Cancún e na Riviera Maya, separados por perfil: ilhas, ruínas maias, cenotes, parques e noite.
+- [Quanto custam os passeios em Cancún](https://travelosviagens.com.br/blog/quanto-custam-os-passeios-em-cancun/): Valores "a partir de" dos principais passeios em Cancún e na Riviera Maya, o que está incluído e as taxas que costumam ser cobradas à parte.
+- [Roteiro de passeios em Cancún para 3, 5 e 7 dias](https://travelosviagens.com.br/blog/roteiro-de-passeios-em-cancun/): Como organizar os passeios em Cancún conforme os dias de viagem: sugestões de roteiro para 3, 5 e 7 dias, de quem mora na cidade.
 
 ## Destinos
 Cancún, Playa del Carmen, Tulum, Isla Mujeres, Cozumel, Holbox, Bacalar e cenotes da Riviera Maya.
