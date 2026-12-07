@@ -410,6 +410,38 @@
   .hero-trust span{color:#7ee0c8;}
   .hero-trust:hover{color:#fff;}
   @media (max-width:640px){.hero-trust{font-size:.76rem;margin-top:12px;}}
+
+.cat-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;}
+.cat-chips a{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;background:rgba(0,0,0,.18);backdrop-filter:blur(4px);}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;}
+.extra-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;}
+.extra-card h3{font-size:1.05rem;margin:0 0 6px;}
+.extra-card p{font-size:.92rem;color:var(--ink-soft);margin:0 0 12px;}
+.home-tours{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.htour{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;}
+.htour img{display:block;width:100%;height:150px;object-fit:cover;}
+.htour div{padding:12px 14px 14px;}
+.htour b{display:block;color:var(--ink);line-height:1.3;}
+.htour span{display:block;font-size:.85rem;color:var(--ink-soft);margin-top:4px;}
+.htour em{display:block;font-style:normal;font-weight:700;color:var(--blue);margin-top:6px;font-size:.92rem;}
+.home-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;}
+.about-mini{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center;}
+.about-mini img{width:100%;height:auto;border-radius:18px;}
+.about-mini h2{font-size:clamp(1.4rem,3vw,2rem);margin:10px 0 12px;}
+.about-proof{font-size:.9rem;color:var(--ink-soft);margin:10px 0 16px;}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.guides a{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;}
+.guides b{display:block;color:var(--ink);margin-bottom:6px;}
+.guides span{font-size:.9rem;color:var(--ink-soft);}
+.home-tickets .ticket-top h3{font-size:1.22rem;}
+.home-tickets .ticket-tagline{font-size:.9rem;}
+.home-tickets .tpb-note{min-height:4.2em;margin:0;}
+.home-tickets .ticket-price-box.tbd{min-height:88px;display:flex;align-items:center;justify-content:center;}
+.home-faq details{border-bottom:1px solid var(--line);padding:12px 0;}
+.home-faq summary{cursor:pointer;font-weight:600;}
+.home-faq p{margin:8px 0 0;color:var(--ink-soft);}
+@media (max-width:900px){.home-tours{grid-template-columns:repeat(2,1fr);}.guides{grid-template-columns:1fr;}}
+@media (max-width:719px){.extras{grid-template-columns:1fr;}.about-mini{grid-template-columns:1fr;}.about-mini img{max-width:280px;}.htour img{height:120px;}}
 </style>
 <noscript><style>.tab-panel{display:block;margin-bottom:40px;}.fronts-tabs{display:none;}</style></noscript>
 </head>
@@ -424,12 +456,7 @@
     </a>
     <nav aria-label="Menu principal">
       <ul class="nav-links">
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#pacotes" data-goto-tab="prontos">Pacotes</a></li>
-        <li><a href="#pacotes" data-goto-tab="medida">Sob medida</a></li>
-        <li><a href="#pacotes" data-goto-tab="passeios">Passeios</a></li>
-        <li><a href="#pacotes" data-goto-tab="grupos">Excursões em grupo</a></li>
-        <li><a href="#destinos">Destinos</a></li>
+<li><a href="#pacotes">Pacotes</a></li><li><a href="#passeios">Passeios</a></li><li><a href="/blog/">Blog</a></li><li><a href="/sobre/">Sobre</a></li>
       </ul>
     </nav>
     <div class="nav-right">
@@ -439,12 +466,7 @@
     </div>
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Menu do celular">
-    <a href="#sobre" data-close-menu>Sobre</a>
-    <a href="#pacotes" data-goto-tab="prontos" data-close-menu>Pacotes</a>
-    <a href="#pacotes" data-goto-tab="medida" data-close-menu>Sob medida</a>
-    <a href="#pacotes" data-goto-tab="passeios" data-close-menu>Passeios</a>
-    <a href="#pacotes" data-goto-tab="grupos" data-close-menu>Excursões em grupo</a>
-    <a href="#destinos" data-close-menu>Destinos</a>
+<a href="#pacotes" data-close-menu>Pacotes</a><a href="#passeios" data-close-menu>Passeios</a><a href="/blog/" data-close-menu>Blog</a><a href="/sobre/" data-close-menu>Sobre</a>
     <div class="lang-toggle" role="group" aria-label="Idioma"><a href="/" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT</a><a href="/es/" hreflang="es" lang="es">ES</a><a href="/en/" hreflang="en" lang="en">EN</a></div>
   </nav>
 </header>
@@ -456,424 +478,144 @@
   <div class="wrap hero-copy">
     <span class="eyebrow">Agência de viagens · Cancún &amp; Caribe</span>
     <h1>Tudo o que sua <em>viagem ao Caribe</em> precisa, em um só lugar.</h1>
-    <p class="lead">Moramos em Cancún e sabemos o que vale a pena nos resorts da região. Pacotes prontos, roteiros sob medida e excursões.</p>
+    <p class="lead">Moramos em Cancún. Pacotes saindo do Brasil e os passeios mais procurados da região, com atendimento em português pelo WhatsApp.</p>
     <div class="hero-ctas">
       <a class="btn btn-primary" href="#pacotes">Ver pacotes</a>
-      <a class="btn btn-ghost" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20TravelOS%20e%20quero%20saber%20mais%20sobre%20viagens%20para%20Canc%C3%BAn/Caribe." data-wa="default" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="btn btn-ghost" href="#passeios">Ver passeios</a>
     </div>
     <a class="hero-trust" href="https://cadastur.turismo.gov.br/cadastur/#!/public/qrcode/57944150000170" target="_blank" rel="noopener"><span aria-hidden="true">✓</span> Agência registrada no Cadastur · <u>verificar</u></a>
-  </div>
-  <div class="hero-peek" aria-label="Escolha seu pacote">
-    <div class="wrap hero-peek-row">
-      <a class="peek-card" href="/pacotes/cancun-livre/"><img src="/img/dest-cancun.webp" width="640" height="400" alt="" loading="lazy" decoding="async"><span class="peek-name">Cancún Livre</span><span class="peek-tag">Cancún no seu ritmo</span></a><a class="peek-card" href="/pacotes/cancun-essencial/"><img src="/img/pkg-essencial.webp" width="640" height="400" alt="" loading="lazy" decoding="async"><span class="peek-name">Cancún Essencial</span><span class="peek-tag">Sua experiência all inclusive</span></a><a class="peek-card" href="/pacotes/cancun-conforto/"><img src="/img/pkg-conforto.webp" width="640" height="400" alt="" loading="lazy" decoding="async"><span class="peek-name">Cancún Conforto</span><span class="peek-tag">Mais estrutura, melhor serviço</span></a><a class="peek-card" href="/pacotes/cancun-premium/"><img src="/img/pkg-premium.webp" width="640" height="400" alt="" loading="lazy" decoding="async"><span class="peek-name">Cancún Premium</span><span class="peek-tag">O topo da nossa seleção</span></a>
-    </div>
+    <nav class="cat-chips" aria-label="Tipos de passeio">
+      <a href="/passeios/#ilhas">Ilhas e mar</a><a href="/passeios/#cultura">Ruínas maias</a><a href="/passeios/#aventura">Cenotes e aventura</a><a href="/passeios/#parques">Parques e noite</a>
+    </nav>
   </div>
 </section>
 
 <section id="pacotes">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">Como viajar conosco</span>
-      <h2>Quatro formas de viajar conosco.</h2>
-      <p>Escolha o formato que combina com o seu momento — todos passam por nós, do início ao fim.</p>
+      <span class="eyebrow">Viagens saindo do Brasil</span>
+      <h2>Pacotes para Cancún com aéreo, hotel e traslado.</h2>
+      <p>Saída de Guarulhos, com aéreo, hotel e traslado privativo. Valores por pessoa, para 2 adultos.</p>
     </div>
-
-    <div class="fronts-tabs" role="tablist">
-      <button type="button" class="tab-btn active" role="tab" id="tab-prontos" aria-selected="true" aria-controls="panel-prontos" data-tab="prontos">Pacotes prontos</button>
-      <button type="button" class="tab-btn" role="tab" id="tab-medida" aria-selected="false" aria-controls="panel-medida" tabindex="-1" data-tab="medida">Viagem sob medida</button>
-      <button type="button" class="tab-btn" role="tab" id="tab-passeios" aria-selected="false" aria-controls="panel-passeios" tabindex="-1" data-tab="passeios">Passeios locais</button>
-      <button type="button" class="tab-btn" role="tab" id="tab-grupos" aria-selected="false" aria-controls="panel-grupos" tabindex="-1" data-tab="grupos">Excursões em grupo</button>
-    </div>
-
-    <div class="tab-panel active" role="tabpanel" id="panel-prontos" aria-labelledby="tab-prontos" data-panel="prontos">
-      <div class="tickets">
+    
+    <div class="tab-panel active" data-panel="prontos">
+      <div class="tickets home-tickets">
         <div class="ticket tier-livre is-priced">
           <div class="ticket-photo"><img src="/img/dest-cancun.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
-          <div class="ticket-top">
-            <h3>Cancún Livre</h3>
-            <p class="ticket-tagline">Cancún no seu ritmo</p>
-          </div>
+          <div class="ticket-top"><h3>Cancún Livre</h3><p class="ticket-tagline">Cancún no seu ritmo</p></div>
           <div class="ticket-body">
+            <div class="ticket-meta"><span class="tm-main">7 noites · 2 adultos</span><span class="tm-origin">Saída de Guarulhos</span></div>
+            <ul class="ticket-incl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 4l-5.5 17-4-7.5z M11.5 13.5 21 4"/></svg>Aéreo ida e volta</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h11v17 M15 9h5v12 M2 21h20 M7.5 7.5h1 M11 7.5h1 M7.5 11h1 M11 11h1 M7.5 14.5h1 M11 14.5h1 M8.5 21v-3h3v3"/></svg>ibis Cancún Centro ou similar · sem refeições</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z M3 16v3h3v-3 M18 16v3h3v-3 M3 12h18 M7 14h.5 M16.5 14h.5"/></svg>Traslado privativo ida e volta</li></ul>
+            <div class="ticket-price-box has-value"><div class="tpb-left"><span class="tpb-eyebrow">A partir de</span><span class="tpb-value">R$ 3.645</span></div><div class="tpb-right"><span>por pessoa</span><span>Pacote para 2 adultos</span></div></div>
             
-            <div class="ticket-meta">
-              <span class="tm-main">7 noites · 2 adultos</span>
-              <span class="tm-origin">Saída de Guarulhos</span>
-            </div>
-            <ul class="ticket-incl">
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 4l-5.5 17-4-7.5z M11.5 13.5 21 4"/></svg>Aéreo ida e volta</li>
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h11v17 M15 9h5v12 M2 21h20 M7.5 7.5h1 M11 7.5h1 M7.5 11h1 M11 11h1 M7.5 14.5h1 M11 14.5h1 M8.5 21v-3h3v3"/></svg>ibis Cancún Centro ou similar · sem refeições</li>
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z M3 16v3h3v-3 M18 16v3h3v-3 M3 12h18 M7 14h.5 M16.5 14h.5"/></svg>Traslado privativo ida e volta</li>
-            </ul>
-            <div class="ticket-price-box has-value">
-              <div class="tpb-left">
-                <span class="tpb-eyebrow">A partir de</span>
-                <span class="tpb-value">R$ 3.645</span>
-              </div>
-              <div class="tpb-right">
-                <span>por pessoa</span>
-                <span>Pacote para 2 adultos</span>
-              </div>
-            </div>
             <p class="tpb-note">Valor sujeito a confirmação e formas de pagamento. <a href="/termos/">Ver condições</a></p>
-            <div class="ticket-actions">
-              <a class="btn btn-primary btn-sm" href="/pacotes/cancun-livre/">Ver detalhes</a>
-            </div>
-            
+            <div class="ticket-actions"><a class="btn btn-primary btn-sm" href="/pacotes/cancun-livre/">Ver detalhes</a></div>
           </div>
         </div>
         <div class="ticket tier-ess is-priced">
-          <div class="ticket-photo"><img src="/img/pkg-essencial.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
-          <div class="ticket-top">
-            <h3>Cancún Essencial</h3>
-            <p class="ticket-tagline">Sua experiência all inclusive</p>
-          </div>
-          <div class="ticket-body">
-            
-            <div class="ticket-meta">
-              <span class="tm-main">5 ou 7 noites · 2 adultos</span>
-              <span class="tm-origin">Saída de Guarulhos</span>
-            </div>
-            <ul class="ticket-incl">
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 4l-5.5 17-4-7.5z M11.5 13.5 21 4"/></svg>Aéreo ida e volta</li>
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h11v17 M15 9h5v12 M2 21h20 M7.5 7.5h1 M11 7.5h1 M7.5 11h1 M11 11h1 M7.5 14.5h1 M11 14.5h1 M8.5 21v-3h3v3"/></svg>Cancun Bay ou similar · All Inclusive</li>
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z M3 16v3h3v-3 M18 16v3h3v-3 M3 12h18 M7 14h.5 M16.5 14h.5"/></svg>Traslado privativo ida e volta</li>
-            </ul>
-            <div class="ticket-price-box has-value">
-              <div class="tpb-left">
-                <span class="tpb-eyebrow">A partir de</span>
-                <span class="tpb-value">R$ 5.172</span>
-              </div>
-              <div class="tpb-right">
-                <span>por pessoa</span>
-                <span>Pacote para 2 adultos</span>
-              </div>
-            </div>
-            <p class="tpb-note">Valor sujeito a confirmação e formas de pagamento. <a href="/termos/">Ver condições</a></p>
-            <div class="ticket-actions">
-              <a class="btn btn-primary btn-sm" href="/pacotes/cancun-essencial/">Ver detalhes</a>
-            </div>
-            
-          </div>
-        </div>
-        <div class="ticket tier-conf is-priced">
           <div class="ticket-photo"><img src="/img/pkg-conforto.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
-          <div class="ticket-top">
-            <h3>Cancún Conforto</h3>
-            <p class="ticket-tagline">Mais estrutura, melhor serviço</p>
-          </div>
+          <div class="ticket-top"><h3>Cancún All Inclusive</h3><p class="ticket-tagline">Resort com tudo incluído</p></div>
           <div class="ticket-body">
+            <div class="ticket-meta"><span class="tm-main">5 ou 7 noites · 2 adultos</span><span class="tm-origin">Saída de Guarulhos</span></div>
+            <ul class="ticket-incl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 4l-5.5 17-4-7.5z M11.5 13.5 21 4"/></svg>Aéreo ida e volta</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h11v17 M15 9h5v12 M2 21h20 M7.5 7.5h1 M11 7.5h1 M7.5 11h1 M11 11h1 M7.5 14.5h1 M11 14.5h1 M8.5 21v-3h3v3"/></svg>Resort all inclusive na Zona Hoteleira</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z M3 16v3h3v-3 M18 16v3h3v-3 M3 12h18 M7 14h.5 M16.5 14h.5"/></svg>Traslado privativo ida e volta</li></ul>
+            <div class="ticket-price-box has-value"><div class="tpb-left"><span class="tpb-eyebrow">A partir de</span><span class="tpb-value">R$ 5.172</span></div><div class="tpb-right"><span>por pessoa</span><span>Pacote para 2 adultos</span></div></div>
             
-            <div class="ticket-meta">
-              <span class="tm-main">5 ou 7 noites · 2 adultos</span>
-              <span class="tm-origin">Saída de Guarulhos</span>
-            </div>
-            <ul class="ticket-incl">
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 4l-5.5 17-4-7.5z M11.5 13.5 21 4"/></svg>Aéreo ida e volta</li>
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h11v17 M15 9h5v12 M2 21h20 M7.5 7.5h1 M11 7.5h1 M7.5 11h1 M11 11h1 M7.5 14.5h1 M11 14.5h1 M8.5 21v-3h3v3"/></svg>Krystal Grand Cancún ou similar · All Inclusive</li>
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z M3 16v3h3v-3 M18 16v3h3v-3 M3 12h18 M7 14h.5 M16.5 14h.5"/></svg>Traslado privativo ida e volta</li>
-            </ul>
-            <div class="ticket-price-box has-value">
-              <div class="tpb-left">
-                <span class="tpb-eyebrow">A partir de</span>
-                <span class="tpb-value">R$ 6.310</span>
-              </div>
-              <div class="tpb-right">
-                <span>por pessoa</span>
-                <span>Pacote para 2 adultos</span>
-              </div>
-            </div>
             <p class="tpb-note">Valor sujeito a confirmação e formas de pagamento. <a href="/termos/">Ver condições</a></p>
-            <div class="ticket-actions">
-              <a class="btn btn-primary btn-sm" href="/pacotes/cancun-conforto/">Ver detalhes</a>
-            </div>
-            
+            <div class="ticket-actions"><a class="btn btn-primary btn-sm" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20pacote%20Canc%C3%BAn%20All%20Inclusive.%20Pode%20me%20passar%20mais%20detalhes%3F" target="_blank" rel="noopener">Quero esse pacote</a></div>
           </div>
         </div>
-        <div class="ticket tier-prem is-priced">
-          <div class="ticket-photo"><img src="/img/pkg-premium.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
-          <div class="ticket-top">
-            <h3>Cancún Premium</h3>
-            <p class="ticket-tagline">O topo da nossa seleção</p>
-          </div>
+        <div class="ticket tier-conf">
+          <div class="ticket-photo"><img src="/img/hm-lua-de-mel.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+          <div class="ticket-top"><h3>Viagem sob medida</h3><p class="ticket-tagline">Inclusive lua de mel</p></div>
           <div class="ticket-body">
-            
-            <div class="ticket-meta">
-              <span class="tm-main">5 ou 7 noites · 2 adultos</span>
-              <span class="tm-origin">Saída de Guarulhos</span>
-            </div>
-            <ul class="ticket-incl">
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 4l-5.5 17-4-7.5z M11.5 13.5 21 4"/></svg>Aéreo ida e volta</li>
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h11v17 M15 9h5v12 M2 21h20 M7.5 7.5h1 M11 7.5h1 M7.5 11h1 M11 11h1 M7.5 14.5h1 M11 14.5h1 M8.5 21v-3h3v3"/></svg>Grand Fiesta Americana Coral Beach ou similar · All Inclusive</li>
-              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z M3 16v3h3v-3 M18 16v3h3v-3 M3 12h18 M7 14h.5 M16.5 14h.5"/></svg>Traslado privativo ida e volta</li>
-            </ul>
-            <div class="ticket-price-box has-value">
-              <div class="tpb-left">
-                <span class="tpb-eyebrow">A partir de</span>
-                <span class="tpb-value">R$ 7.666</span>
-              </div>
-              <div class="tpb-right">
-                <span>por pessoa</span>
-                <span>Pacote para 2 adultos</span>
-              </div>
-            </div>
-            <p class="tpb-note">Valor sujeito a confirmação e formas de pagamento. <a href="/termos/">Ver condições</a></p>
-            <div class="ticket-actions">
-              <a class="btn btn-primary btn-sm" href="/pacotes/cancun-premium/">Ver detalhes</a>
-            </div>
-            
+            <div class="ticket-meta"><span class="tm-main">Datas e noites livres</span><span class="tm-origin">Saída de qualquer cidade</span></div>
+            <ul class="ticket-incl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 4l-5.5 17-4-7.5z M11.5 13.5 21 4"/></svg>Aéreo saindo da sua cidade</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h11v17 M15 9h5v12 M2 21h20 M7.5 7.5h1 M11 7.5h1 M7.5 11h1 M11 11h1 M7.5 14.5h1 M11 14.5h1 M8.5 21v-3h3v3"/></svg>Hotel ou resort à sua escolha</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z M3 16v3h3v-3 M18 16v3h3v-3 M3 12h18 M7 14h.5 M16.5 14h.5"/></svg>Traslado e passeios do seu jeito</li></ul>
+            <div class="ticket-price-box tbd"><span class="tpb-value">Sob consulta</span></div>
+            <p class="tpb-note">Orçamento sem compromisso pelo WhatsApp, para casais, famílias e amigos.</p>
+            <div class="ticket-actions"><a class="btn btn-primary btn-sm" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Quero%20montar%20uma%20viagem%20sob%20medida.%20Podemos%20conversar%20sobre%20datas%20e%20or%C3%A7amento%3F" target="_blank" rel="noopener">Montar minha viagem</a></div>
+          </div>
+        </div>
+        <div class="ticket tier-prem">
+          <div class="ticket-photo"><img src="/img/dest-isla.webp" width="640" height="400" alt="" loading="lazy" decoding="async"></div>
+          <div class="ticket-top"><h3>Excursões em grupo</h3><p class="ticket-tagline">Em breve</p></div>
+          <div class="ticket-body">
+            <div class="ticket-meta"><span class="tm-main">Datas a definir</span><span class="tm-origin">Saída do Brasil</span></div>
+            <ul class="ticket-incl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 4l-5.5 17-4-7.5z M11.5 13.5 21 4"/></svg>Aéreo e hotel para o grupo</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h11v17 M15 9h5v12 M2 21h20 M7.5 7.5h1 M11 7.5h1 M7.5 11h1 M11 11h1 M7.5 14.5h1 M11 14.5h1 M8.5 21v-3h3v3"/></svg>Roteiro montado por nós</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4z M3 16v3h3v-3 M18 16v3h3v-3 M3 12h18 M7 14h.5 M16.5 14h.5"/></svg>Acompanhamento durante a viagem</li></ul>
+            <div class="ticket-price-box tbd"><span class="tpb-value">Em breve</span></div>
+            <p class="tpb-note">Deixe seu contato para saber das próximas datas.</p>
+            <div class="ticket-actions"><a class="btn btn-ghost btn-sm" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Quero%20ser%20avisado%20quando%20as%20excurs%C3%B5es%20em%20grupo%20da%20TravelOS%20abrirem." target="_blank" rel="noopener">Quero ser avisado</a></div>
           </div>
         </div>
         
-      </div>
-      <div class="honeymoon" id="lua-de-mel">
-        <img class="hm-photo" src="/img/hm-lua-de-mel.webp" width="768" height="512" alt="" loading="lazy" decoding="async">
-        <div class="hm-main">
-          <div class="hm-text">
-            <span class="ticket-tier hm-tag">Lua de mel</span>
-            <h3>Lua de mel no Caribe, do jeito de vocês</h3>
-            <p>Um pacote pensado para casais: resort escolhido a dedo por nós e os detalhes que fazem a diferença já combinados antes da chegada. Montamos tudo de acordo com o perfil, as datas e o orçamento de vocês.</p>
-          </div>
-          <ul class="ticket-feats hm-feats">
-            <li>Resort adults only ou romântico, selecionado por nós</li><li>Aviso de lua de mel ao hotel e pedido de cortesias e upgrade, quando disponíveis</li><li>Traslado privativo aeroporto–hotel–aeroporto</li><li>Jantar romântico reservado para uma das noites</li><li>Passeio a dois, como catamarã ao pôr do sol em Isla Mujeres</li><li>Suporte direto conosco, no WhatsApp, durante toda a viagem</li><li>Vídeo com drone do casal na praia, feito por nós</li>
-          </ul>
-          <div class="ticket-actions" style="margin-top:6px;">
-            <a class="btn btn-primary btn-sm" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Vi%20o%20pacote%20de%20lua%20de%20mel%20no%20site%20da%20TravelOS%20e%20queremos%20montar%20a%20nossa.%20Podemos%20conversar%20sobre%20datas%20e%20or%C3%A7amento%3F" target="_blank" rel="noopener">Quero montar nossa lua de mel</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="tab-panel" role="tabpanel" id="panel-medida" aria-labelledby="tab-medida" data-panel="medida">
-      <div class="steps">
-        <div class="step"><span class="mono">01</span><h3>Conversa inicial</h3><p>Perfil de viagem, datas, orçamento e o que não pode faltar no seu roteiro.</p></div>
-        <div class="step"><span class="mono">02</span><h3>Roteiro fechado</h3><p>Hospedagem, passeios e traslados montados especialmente para você, com preço claro.</p></div>
-        <div class="step"><span class="mono">03</span><h3>Reserva e acompanhamento</h3><p>Do embarque ao desembarque, com suporte direto conosco, no WhatsApp.</p></div>
-        
-      </div>
-      <div style="margin-top:28px;"><a class="btn btn-primary" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Quero%20montar%20uma%20viagem%20sob%20medida.%20Podemos%20conversar%20sobre%20datas%20e%20or%C3%A7amento%3F" target="_blank" rel="noopener">Montar minha viagem sob medida</a></div>
-    </div>
-
-    <div class="tab-panel" role="tabpanel" id="panel-passeios" aria-labelledby="tab-passeios" data-panel="passeios">
-      <p class="groups-intro">Além dos pacotes para Cancún e Caribe, também vendemos os passeios de um dia mais procurados da região — para quem já vai viajar ou quer complementar o roteiro.</p>
-      <div class="excursion-list">
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-chichen.webp" width="560" height="420" alt="Chichén Itzá" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/chichen-itza/" style="color:inherit;text-decoration:none;">Chichén Itzá</a></h3><p>Dia inteiro até uma das 7 maravilhas do mundo moderno.</p><p style="margin-top:6px;"><a href="/passeios/chichen-itza/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">MEIO DIA</span><img src="/img/exc-cenote.webp" width="560" height="420" alt="Cenotes &amp; Vila Maya" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/cenotes-vila-maia/" style="color:inherit;text-decoration:none;">Cenotes &amp; Vila Maya</a></h3><p>Mergulho em cenote natural com almoço em vila local.</p><p style="margin-top:6px;"><a href="/passeios/cenotes-vila-maia/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-isla.webp" width="560" height="420" alt="Isla Mujeres de barco" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/isla-mujeres-catamara/" style="color:inherit;text-decoration:none;">Isla Mujeres de barco</a></h3><p>Catamarã, snorkel e praia em uma das ilhas mais bonitas do Caribe.</p><p style="margin-top:6px;"><a href="/passeios/isla-mujeres-catamara/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-tulum.webp" width="560" height="420" alt="Tulum" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/tulum-cenote-playa-del-carmen/" style="color:inherit;text-decoration:none;">Tulum</a></h3><p>Ruínas à beira-mar e cenote, com tempo livre na vila.</p><p style="margin-top:6px;"><a href="/passeios/tulum-cenote-playa-del-carmen/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-xcaret.webp" width="560" height="420" alt="Xel-Há &amp; Xcaret" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/xcaret-xel-ha/" style="color:inherit;text-decoration:none;">Xel-Há &amp; Xcaret</a></h3><p>Parques naturais all-inclusive, ideal para famílias.</p><p style="margin-top:6px;"><a href="/passeios/xcaret-xel-ha/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-cozumel.webp" width="560" height="420" alt="Cozumel de ferry" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/cozumel-ferry-snorkel/" style="color:inherit;text-decoration:none;">Cozumel de ferry</a></h3><p>Mergulho na segunda maior barreira de corais do mundo.</p><p style="margin-top:6px;"><a href="/passeios/cozumel-ferry-snorkel/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">NOITE</span><img src="/img/exc-joya.webp" width="560" height="420" alt="Joyà" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/joya-cirque-du-soleil/" style="color:inherit;text-decoration:none;">Joyà</a></h3><p>Espetáculo teatral e circense do Cirque du Soleil, em teatro próprio dentro do resort Vidanta, na Riviera Maya.</p><p style="margin-top:6px;"><a href="/passeios/joya-cirque-du-soleil/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-coba.webp" width="560" height="420" alt="Cobá" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/coba/" style="color:inherit;text-decoration:none;">Cobá</a></h3><p>Ruínas maias na selva com a pirâmide mais alta de Quintana Roo, subida de bicicleta entre os templos, com parada em cenote.</p><p style="margin-top:6px;"><a href="/passeios/coba/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">NOITE</span><img src="/img/exc-xoximilco.webp" width="560" height="420" alt="Xoximilco" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/xoximilco/" style="color:inherit;text-decoration:none;">Xoximilco</a></h3><p>Festa mexicana sobre a água em trajineras coloridas, com mariachi, tequila e comida típica.</p><p style="margin-top:6px;"><a href="/passeios/xoximilco/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-atv.webp" width="560" height="420" alt="ATV, zipline e cenote" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/atv-tirolesa-cenote/" style="color:inherit;text-decoration:none;">ATV, zipline e cenote</a></h3><p>Trilha de quadriciclo na selva, zipline, banho de cenote e degustação de tequila em um só passeio.</p><p style="margin-top:6px;"><a href="/passeios/atv-tirolesa-cenote/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-contoy.webp" width="560" height="420" alt="Isla Contoy" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/isla-contoy/" style="color:inherit;text-decoration:none;">Isla Contoy</a></h3><p>Ilha-reserva natural desabitada, com praias intocadas e observação de aves marinhas, partindo de barco de Isla Mujeres.</p><p style="margin-top:6px;"><a href="/passeios/isla-contoy/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">MEIO DIA</span><img src="/img/exc-riosecreto.webp" width="560" height="420" alt="Río Secreto" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/rio-secreto/" style="color:inherit;text-decoration:none;">Río Secreto</a></h3><p>Rio subterrâneo dentro de cavernas, com estalactites e estalagmites, em trilha guiada flutuando na água.</p><p style="margin-top:6px;"><a href="/passeios/rio-secreto/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-holbox.webp" width="560" height="420" alt="Holbox e Punta Mosquito" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/holbox-punta-mosquito/" style="color:inherit;text-decoration:none;">Holbox e Punta Mosquito</a></h3><p>Ilha sem carros, de ruas de areia, com passeio de lancha até o banco de areia de Punta Mosquito, em mar raso e turquesa.</p><p style="margin-top:6px;"><a href="/passeios/holbox-punta-mosquito/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">NOITE</span><img src="/img/exc-cocobongo.webp" width="560" height="420" alt="Coco Bongo" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/coco-bongo/" style="color:inherit;text-decoration:none;">Coco Bongo</a></h3><p>A balada-show mais famosa de Cancún, com acrobatas, música ao vivo e apresentações inspiradas em grandes artistas.</p><p style="margin-top:6px;"><a href="/passeios/coco-bongo/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-coloradas.webp" width="560" height="420" alt="Las Coloradas e Río Lagartos" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/las-coloradas-rio-lagartos/" style="color:inherit;text-decoration:none;">Las Coloradas e Río Lagartos</a></h3><p>Lagoas cor-de-rosa naturais e passeio de barco pela reserva de Río Lagartos, com flamingos e manguezais.</p><p style="margin-top:6px;"><a href="/passeios/las-coloradas-rio-lagartos/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-akumal.webp" width="560" height="420" alt="Akumal e Tulum com tartarugas" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/akumal-tartarugas-tulum/" style="color:inherit;text-decoration:none;">Akumal e Tulum com tartarugas</a></h3><p>Snorkel com tartarugas marinhas na baía de Akumal e visita às ruínas de Tulum, à beira-mar.</p><p style="margin-top:6px;"><a href="/passeios/akumal-tartarugas-tulum/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-casatortuga.webp" width="560" height="420" alt="Tulum, cenotes e tirolesas" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/tulum-cenotes-tirolesas/" style="color:inherit;text-decoration:none;">Tulum, cenotes e tirolesas</a></h3><p>Ruínas de Tulum e circuito de cenotes com tirolesas e saltos na água, em um dia de aventura.</p><p style="margin-top:6px;"><a href="/passeios/tulum-cenotes-tirolesas/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-cielo.webp" width="560" height="420" alt="Catamarã em Cozumel" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/catamara-cozumel-el-cielo/" style="color:inherit;text-decoration:none;">Catamarã em Cozumel</a></h3><p>Dia de catamarã com snorkel nos recifes de coral e parada em El Cielo, de água rasa e cristalina.</p><p style="margin-top:6px;"><a href="/passeios/catamara-cozumel-el-cielo/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">MEIO DIA</span><img src="/img/exc-lancha.webp" width="560" height="420" alt="Lancha na lagoa e barco transparente" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/jungle-tour-lancha-barco-transparente/" style="color:inherit;text-decoration:none;">Lancha na lagoa e barco transparente</a></h3><p>Pilote sua própria lancha pelos manguezais da lagoa de Cancún até o recife, ou veja o fundo do mar em um barco transparente.</p><p style="margin-top:6px;"><a href="/passeios/jungle-tour-lancha-barco-transparente/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">FULL DAY</span><img src="/img/exc-tubarao.webp" width="560" height="420" alt="Nado com tubarão-baleia" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/nado-tubarao-baleia/" style="color:inherit;text-decoration:none;">Nado com tubarão-baleia</a></h3><p>De junho a setembro: snorkel ao lado do maior peixe do mundo, em mar aberto.</p><p style="margin-top:6px;"><a href="/passeios/nado-tubarao-baleia/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        <article class="excursion">
-          <div class="excursion-photo"><span class="tag">MEIO DIA</span><img src="/img/exc-golfinho.webp" width="560" height="420" alt="Nado com golfinhos" loading="lazy" decoding="async"></div>
-          <div class="excursion-body"><h3><a href="/passeios/nado-com-golfinhos/" style="color:inherit;text-decoration:none;">Nado com golfinhos</a></h3><p>Interação e nado com golfinhos em parque marinho, acompanhado de instrutores, em Cancún ou Isla Mujeres.</p><p style="margin-top:6px;"><a href="/passeios/nado-com-golfinhos/" style="font-weight:600;font-size:.9rem;">Ver detalhes</a></p></div>
-        </article>
-        
-      </div>
-      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;"><a class="btn btn-primary btn-sm" href="/passeios/">Ver todos os passeios</a><a class="btn btn-ghost btn-sm" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Vi%20os%20passeios%20locais%20no%20site%20e%20quero%20saber%20mais%20detalhes." target="_blank" rel="noopener">Perguntar sobre um passeio</a></div>
-    </div>
-
-    <div class="tab-panel" role="tabpanel" id="panel-grupos" aria-labelledby="tab-grupos" data-panel="grupos">
-      <p class="groups-intro">Uma nova frente da TravelOS: excursões fechadas, saindo do Brasil, para grupos pequenos de até 10 pessoas — com roteiro, acompanhamento e curadoria do início ao fim.</p>
-      <div class="groups-grid">
-        <div class="group-card">
-          <span class="group-badge">Em breve</span>
-          <h3>Cancún em grupo</h3>
-          <p>Uma saída fechada direto para Cancún, com o mesmo cuidado dos nossos pacotes individuais, agora pensada para grupos.</p>
-          <div class="group-meta"><span>Grupos de até 10 pessoas</span><span>Saída: Guarulhos (GRU)</span></div>
-        </div>
-        <div class="group-card">
-          <span class="group-badge">Em breve</span>
-          <h3>Ásia — China &amp; Tailândia</h3>
-          <p>Uma imersão pela Ásia, dos templos de Bangkok à Muralha da China, em roteiro fechado e acompanhado.</p>
-          <div class="group-meta"><span>Grupos de até 10 pessoas</span><span>Saída: Guarulhos (GRU)</span></div>
-        </div>
-        <div class="group-card">
-          <span class="group-badge">Em breve</span>
-          <h3>Amazônia</h3>
-          <p>Uma expedição pela Amazônia brasileira, com hospedagem selecionada e roteiro guiado do início ao fim.</p>
-          <div class="group-meta"><span>Grupos de até 10 pessoas</span><span>Saída: Guarulhos (GRU)</span></div>
-        </div>
-        
-      </div>
-      <div class="groups-cta">
-        <p>Quer ser avisado assim que as vagas abrirem?</p>
-        <a class="btn btn-primary btn-sm" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Quero%20ser%20avisado%20quando%20as%20excurs%C3%B5es%20em%20grupo%20da%20TravelOS%20abrirem." target="_blank" rel="noopener">Quero ser avisado</a>
       </div>
     </div>
   </div>
 </section>
 
-<section id="destinos" style="padding-block:0;">
-  <div class="wrap" style="padding-block:76px;">
+<section id="passeios" class="band-sand">
+  <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">Para incluir no seu roteiro</span>
-      <h2>Destinos para estender sua viagem.</h2>
-      <p>Lugares que conhecemos de perto e que combinam bem com alguns dias a mais na sua viagem ao Caribe. Vários também podem ser feitos como passeio de um dia a partir de Cancún. Abra um destino para ver os detalhes.</p>
+      <span class="eyebrow">Passeios em Cancún</span>
+      <h2>Passeios mais procurados.</h2>
+      <p>Para quem já está em Cancún ou vai chegar. Busca no hotel e suporte em português antes e durante o passeio.</p>
     </div>
-    <div class="dest-grid">
-      <article class="dest-card" data-large="/img/dest-cancun-lg.webp" data-coord="21.16°N 86.85°W">
-        <div class="dest-art"><img src="/img/dest-cancun.webp" width="640" height="400" alt="Cancún" loading="lazy" decoding="async"></div>
-        <div class="dest-info"><span class="coord mono">21.16°N 86.85°W</span><h3>Cancún</h3><p>Zona Hotelera, onde moramos — recomendação de primeira mão.</p><p class="dest-detail">A Zona Hotelera é onde moramos e vivemos o dia a dia do Caribe mexicano. Além das praias de água turquesa, é a porta de entrada para quase todos os passeios e destinos deste roteiro — por isso conhecemos de perto cada resort, restaurante e os horários com menos gente.</p><button type="button" class="see-more" aria-label="Ver detalhes: Cancún">Ver detalhes →</button></div>
-      </article>
-      <article class="dest-card" data-large="/img/dest-riviera-lg.webp" data-coord="20.63°N 87.07°W">
-        <div class="dest-art"><img src="/img/dest-riviera.webp" width="640" height="400" alt="Playa del Carmen" loading="lazy" decoding="async"></div>
-        <div class="dest-info"><span class="coord mono">20.63°N 87.07°W</span><h3>Playa del Carmen</h3><p>Praia urbana, vida noturna e a Quinta Avenida, no coração da Riviera Maya.</p><p class="dest-detail">A cerca de 45 minutos de Cancún, Playa del Carmen tem uma vibe mais urbana e badalada, com a Quinta Avenida cheia de lojas, bares e restaurantes a poucos passos da praia. É uma boa parada para intercalar dias de resort com noites mais agitadas, e também serve de base para passeios a Cozumel e Tulum.</p><button type="button" class="see-more" aria-label="Ver detalhes: Playa del Carmen">Ver detalhes →</button></div>
-      </article>
-      <article class="dest-card" data-large="/img/dest-tulum-lg.webp" data-coord="20.21°N 87.46°W">
-        <div class="dest-art"><img src="/img/dest-tulum.webp" width="640" height="400" alt="Tulum" loading="lazy" decoding="async"></div>
-        <div class="dest-info"><span class="coord mono">20.21°N 87.46°W</span><h3>Tulum</h3><p>Ruínas, cenotes e a vila mais fotografada do Caribe mexicano.</p><p class="dest-detail">Ruínas maias à beira-mar, cenotes por toda a região e uma vila com fama de point boêmio-chique — Tulum combina história, natureza e uma cena gastronômica que cresceu muito nos últimos anos. Fica a cerca de 1h30 de Cancún, e dá para conhecer em um dia ou ficar hospedado por lá alguns dias.</p><button type="button" class="see-more" aria-label="Ver detalhes: Tulum">Ver detalhes →</button></div>
-      </article>
-      <article class="dest-card" data-large="/img/dest-isla-lg.webp" data-coord="21.23°N 86.73°W">
-        <div class="dest-art"><img src="/img/dest-isla.webp" width="640" height="400" alt="Isla Mujeres" loading="lazy" decoding="async"></div>
-        <div class="dest-info"><span class="coord mono">21.23°N 86.73°W</span><h3>Isla Mujeres</h3><p>Travessia rápida, praias tranquilas e ritmo de ilha.</p><p class="dest-detail">A meia hora de barco de Cancún, é uma ilha pequena e sem pressa, com praias calmas como a Playa Norte e um centro charmoso para passear de carrinho de golfe. Ótima opção tanto para um passeio de um dia quanto para quem quer trocar o resort por alguns dias de ilha.</p><button type="button" class="see-more" aria-label="Ver detalhes: Isla Mujeres">Ver detalhes →</button></div>
-      </article>
-      <article class="dest-card" data-large="/img/dest-cozumel-lg.webp" data-coord="20.42°N 86.92°W">
-        <div class="dest-art"><img src="/img/dest-cozumel.webp" width="640" height="400" alt="Cozumel" loading="lazy" decoding="async"></div>
-        <div class="dest-info"><span class="coord mono">20.42°N 86.92°W</span><h3>Cozumel</h3><p>Referência mundial em mergulho e recifes de coral.</p><p class="dest-detail">Referência mundial em mergulho, com a segunda maior barreira de coral do planeta bem na porta. Além dos recifes, tem praias tranquilas e uma vila portuária agradável para caminhar entre um mergulho e outro — chega-se de ferry a partir de Playa del Carmen.</p><button type="button" class="see-more" aria-label="Ver detalhes: Cozumel">Ver detalhes →</button></div>
-      </article>
-      <article class="dest-card" data-large="/img/dest-holbox-lg.webp" data-coord="21.52°N 87.38°W">
-        <div class="dest-art"><img src="/img/dest-holbox.webp" width="640" height="400" alt="Holbox" loading="lazy" decoding="async"></div>
-        <div class="dest-info"><span class="coord mono">21.52°N 87.38°W</span><h3>Holbox</h3><p>Ilha sem carros, areia clara e noites de bioluminescência no mar.</p><p class="dest-detail">Uma ilha sem carros, com ruas de areia, casas coloridas e noites em que a água do mar brilha com bioluminescência (na época certa). É mais isolada e menos badalada que o restante da Riviera Maya, ideal para quem busca desconexão de verdade.</p><button type="button" class="see-more" aria-label="Ver detalhes: Holbox">Ver detalhes →</button></div>
-      </article>
-      <article class="dest-card" data-large="/img/dest-bacalar-lg.webp" data-coord="18.68°N 88.40°W">
-        <div class="dest-art"><img src="/img/dest-bacalar.webp" width="640" height="400" alt="Bacalar" loading="lazy" decoding="async"></div>
-        <div class="dest-info"><span class="coord mono">18.68°N 88.40°W</span><h3>Bacalar</h3><p>A lagoa das sete cores, entre o Caribe e a selva.</p><p class="dest-detail">Conhecida como a lagoa das sete cores, fica no interior de Quintana Roo, entre o Caribe e a selva. A água doce e cristalina lembra uma piscina natural gigante, e o ritmo da cidade é bem mais tranquilo que o do litoral.</p><button type="button" class="see-more" aria-label="Ver detalhes: Bacalar">Ver detalhes →</button></div>
-      </article>
-      <article class="dest-card" data-large="/img/dest-cenote-lg.webp" data-coord="20.5°N 87.4°W">
-        <div class="dest-art"><img src="/img/dest-cenote.webp" width="640" height="400" alt="Cenotes" loading="lazy" decoding="async"></div>
-        <div class="dest-info"><span class="coord mono">20.5°N 87.4°W</span><h3>Cenotes</h3><p>Piscinas naturais de água doce escondidas na selva de Quintana Roo.</p><p class="dest-detail">Piscinas naturais de água doce escondidas na selva, formadas por rios subterrâneos — algumas abertas, outras dentro de cavernas. Dá para nadar, mergulhar com snorkel ou até fazer cenote diving, e vários ficam a poucos minutos de Cancún ou no caminho para Tulum.</p><button type="button" class="see-more" aria-label="Ver detalhes: Cenotes">Ver detalhes →</button></div>
-      </article>
+    <div class="home-tours">
+      <a class="htour" href="/passeios/isla-mujeres-catamara/"><img src="/img/exc-isla.webp" width="560" height="420" alt="Isla Mujeres de catamarã" loading="lazy" decoding="async"><div><b>Isla Mujeres de catamarã</b><span>Dia inteiro (cerca de 8 horas)</span><em>A partir de US$ 59</em></div></a><a class="htour" href="/passeios/jungle-tour-lancha-barco-transparente/"><img src="/img/exc-lancha.webp" width="560" height="420" alt="Jungle Tour e barco transparente" loading="lazy" decoding="async"><div><b>Jungle Tour e barco transparente</b><span>Meio dia (cerca de 2h30)</span><em>A partir de US$ 59</em></div></a><a class="htour" href="/passeios/chichen-itza/"><img src="/img/exc-chichen.webp" width="560" height="420" alt="Chichén Itzá saindo de Cancún" loading="lazy" decoding="async"><div><b>Chichén Itzá saindo de Cancún</b><span>Dia inteiro (cerca de 12 horas)</span><em>A partir de US$ 95</em></div></a><a class="htour" href="/passeios/isla-contoy/"><img src="/img/exc-contoy.webp" width="560" height="420" alt="Isla Contoy" loading="lazy" decoding="async"><div><b>Isla Contoy</b><span>Dia inteiro</span><em>A partir de US$ 129</em></div></a><a class="htour" href="/passeios/tulum-cenotes-tirolesas/"><img src="/img/exc-casatortuga.webp" width="560" height="420" alt="Tulum, cenotes e tirolesas" loading="lazy" decoding="async"><div><b>Tulum, cenotes e tirolesas</b><span>Dia inteiro</span><em>A partir de US$ 119</em></div></a><a class="htour" href="/passeios/xcaret-xel-ha/"><img src="/img/exc-xcaret.webp" width="560" height="420" alt="Parques Xcaret e Xel-Há" loading="lazy" decoding="async"><div><b>Parques Xcaret e Xel-Há</b><span>Dia inteiro</span><em>A partir de US$ 129</em></div></a><a class="htour" href="/passeios/catamara-cozumel-el-cielo/"><img src="/img/exc-cielo.webp" width="560" height="420" alt="Catamarã em Cozumel com El Cielo" loading="lazy" decoding="async"><div><b>Catamarã em Cozumel com El Cielo</b><span>Dia inteiro</span><em>A partir de US$ 139</em></div></a><a class="htour" href="/passeios/coco-bongo/"><img src="/img/exc-cocobongo.webp" width="560" height="420" alt="Coco Bongo" loading="lazy" decoding="async"><div><b>Coco Bongo</b><span>Noite</span><em>A partir de US$ 90</em></div></a>
+    </div>
+    <div class="home-actions"><a class="btn btn-primary" href="/passeios/">Ver todos os 21 passeios</a><a class="btn btn-ghost" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Vi%20os%20passeios%20locais%20no%20site%20e%20quero%20saber%20mais%20detalhes." target="_blank" rel="noopener">Perguntar sobre um passeio</a></div>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Reservar conosco é simples.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="mono">01</span><h3>Escolha</h3><p>Veja os pacotes e passeios no site, com o que inclui e o valor de referência.</p></div>
+      <div class="step"><span class="mono">02</span><h3>Fale no WhatsApp</h3><p>Mande a data e o número de pessoas. Confirmamos a disponibilidade e o valor final.</p></div>
+      <div class="step"><span class="mono">03</span><h3>Tudo por escrito</h3><p>Você recebe a confirmação com todos os detalhes e tem nosso suporte durante a viagem.</p></div>
       
     </div>
   </div>
 </section>
 
-<section id="sobre">
-  <div class="wrap about-grid">
+<section id="sobre" class="band-sand">
+  <div class="wrap about-mini">
+    <img src="/img/fundadores.webp" width="900" height="840" alt="Rafael e Leonardo, fundadores da TravelOS, lado a lado em frente ao mar em Cancún" loading="lazy" decoding="async">
     <div>
       <span class="eyebrow">Quem está do outro lado</span>
-      <h2 style="margin-top:12px;font-size:clamp(1.6rem,3vw,2.2rem);">Rafael e Leo, os dois nomes por trás da TravelOS.</h2>
-      <p style="margin-top:16px;">Somos os dois fundadores da TravelOS. Juntos, conhecemos de perto dezenas de resorts em Cancún e no Caribe, já viajamos por vários países e usamos esse repertório para montar roteiros que nós mesmos faríamos.</p>
-      <img class="about-photo" src="/img/fundadores.webp" width="900" height="840" alt="Rafael e Leonardo, fundadores da TravelOS, lado a lado em frente ao mar em Cancún" loading="lazy" decoding="async">
-    </div>
-    <div class="about-card">
-      <span class="mono">TRAVELOS / FUNDADORES</span>
-      <h3>Rafael Versutti</h3>
-      <p>Advogado (OAB) de formação, hoje vive de vender férias e cria conteúdo sobre viagens.</p>
-      <h3 style="margin-top:16px;">Leonardo Borges</h3>
-      <p>Formado em Artes Cênicas, com 17 anos de experiência trabalhando com viagens — já morou 7 anos em Cancún antes e agora vive na cidade novamente.</p>
-      <ul class="about-list">
-        <li>Vivem em Cancún, no coração do Caribe mexicano</li><li>Conhecem de perto dezenas de resorts e destinos da região</li><li>Rafael trocou o tribunal e Leo trocou os palcos pelas malas prontas</li><li>Compartilham bastidores reais das viagens nas redes sociais</li>
-      </ul>
+      <h2>Rafael e Leo, os dois nomes por trás da TravelOS.</h2>
+      <p>Somos dois brasileiros que moram em Cancún e conhecem de perto os resorts e os passeios da região. Montamos para você o que nós mesmos faríamos.</p>
+      <p class="about-proof"><span aria-hidden="true">✓</span> CNPJ 57.944.150/0001-70, agência registrada no <a href="https://cadastur.turismo.gov.br/cadastur/#!/public/qrcode/57944150000170" target="_blank" rel="noopener">Cadastur</a></p>
+      <a class="btn btn-ghost btn-sm" href="/sobre/">Conheça a TravelOS</a>
     </div>
   </div>
 </section>
 
-<section class="band-sand" aria-labelledby="valores-titulo" style="padding-block:0;">
-  <div class="wrap" style="padding-block:76px;">
-    <div class="section-head">
-      <span class="eyebrow">Por que reservar conosco</span>
-      <h2 id="valores-titulo">Uma agência pequena, com um olhar que agência grande não tem.</h2>
-    </div>
-    <div class="grid-4">
-      <div class="value-card"><span class="num">01</span><h3>Conhecimento de perto</h3><p>Conhecemos de perto dezenas de resorts em Cancún e região. Sabemos o que cada categoria de quarto realmente entrega e quando um upgrade vale a pena.</p></div>
-      <div class="value-card"><span class="num">02</span><h3>Preço sem letra miúda</h3><p>Cada pacote vem com o que está incluso e o que não está, explicado antes de você decidir — não depois.</p></div>
-      <div class="value-card"><span class="num">03</span><h3>Sob medida quando precisa</h3><p>Roteiro construído para o seu perfil de viagem, não um pacote genérico revendido de operadora.</p></div>
-      <div class="value-card"><span class="num">04</span><h3>PT, ES e EN, sempre com gente</h3><p>Atendimento direto conosco, no WhatsApp, em três idiomas — do primeiro contato ao pós-viagem.</p></div>
-      
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap quote-wrap">
-    <span class="quote-mark" aria-hidden="true">&ldquo;</span>
-    <div>
-      <blockquote>Não vendemos viagens que não indicaríamos para a nossa própria família.</blockquote>
-      <div class="quote-attr">Rafael &amp; Leo, fundadores da TravelOS</div>
-    </div>
-  </div>
-</section>
-
-<section>
+<section id="guias">
   <div class="wrap">
-    <div class="final-cta">
+    <div class="section-head">
+      <span class="eyebrow">Guias</span>
+      <h2>Para planejar sua viagem.</h2>
+    </div>
+    <div class="guides">
+      <a href="/blog/melhores-passeios-em-cancun/"><b>Melhores passeios em Cancún: o guia de quem mora aqui</b><span>Os passeios que mais valem a pena em Cancún e na Riviera Maya, separados por perfil: ilhas, ruínas maias, cenotes, parques e noite.</span></a><a href="/blog/quanto-custam-os-passeios-em-cancun/"><b>Quanto custam os passeios em Cancún</b><span>Valores &#34;a partir de&#34; dos principais passeios em Cancún e na Riviera Maya, o que está incluído e as taxas que costumam ser cobradas à parte.</span></a><a href="/blog/roteiro-de-passeios-em-cancun/"><b>Roteiro de passeios em Cancún para 3, 5 e 7 dias</b><span>Como organizar os passeios em Cancún conforme os dias de viagem: sugestões de roteiro para 3, 5 e 7 dias, de quem mora na cidade.</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas">
+  <div class="wrap">
+    <div class="section-head"><h2>Perguntas rápidas</h2></div>
+    <div class="home-faq">
+      <details><summary>O atendimento é em português?</summary><p>Sim. Todo o atendimento da TravelOS é em português, pelo WhatsApp. Nos passeios, os guias locais falam espanhol e inglês.</p></details><details><summary>Os passeios têm busca no hotel?</summary><p>A maioria tem busca e volta ao hotel em Cancún e na Zona Hoteleira. Cada página de passeio mostra de onde é a saída.</p></details><details><summary>Por que os passeios estão em dólar?</summary><p>Porque é a moeda dos fornecedores aqui em Cancún. O valor no site é de referência; o preço final confirmamos na cotação.</p></details><details><summary>Vocês montam lua de mel?</summary><p>Sim. Montamos lua de mel em Cancún e na Riviera Maya sob medida: resort adults only ou romântico, traslado privativo, jantar especial e passeio a dois.</p></details><details><summary>Como pago?</summary><p>Combinamos a forma de pagamento pelo WhatsApp. Os pacotes são fechados com contrato.</p></details>
+    </div>
+    <div class="final-cta" style="margin-top:36px;">
       <div>
         <h2>Bora planejar sua viagem?</h2>
-        <p>Fale conosco no WhatsApp e peça também o link de pagamento junto com o seu pacote.</p>
+        <p>Fale conosco no WhatsApp: pacote, passeio ou viagem sob medida.</p>
       </div>
       <div class="cta-actions">
         <a class="btn btn-primary" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20TravelOS%20e%20quero%20saber%20mais%20sobre%20viagens%20para%20Canc%C3%BAn/Caribe." data-wa="default" target="_blank" rel="noopener">Falar no WhatsApp agora</a>
@@ -882,7 +624,6 @@
     </div>
   </div>
 </section>
-
 </main>
 
 <footer>
@@ -897,12 +638,7 @@
       <div>
         <h2 class="foot-h">Navegação</h2>
         <ul class="foot-links">
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#pacotes" data-goto-tab="prontos">Pacotes</a></li>
-          <li><a href="#pacotes" data-goto-tab="medida">Sob medida</a></li>
-          <li><a href="#pacotes" data-goto-tab="passeios">Passeios</a></li>
-          <li><a href="#pacotes" data-goto-tab="grupos">Excursões em grupo</a></li>
-          <li><a href="#destinos">Destinos</a></li>
+<li><a href="#pacotes">Pacotes</a></li><li><a href="#passeios">Passeios</a></li><li><a href="/blog/">Blog</a></li><li><a href="/sobre/">Sobre</a></li>
         </ul>
       </div>
       <div>
