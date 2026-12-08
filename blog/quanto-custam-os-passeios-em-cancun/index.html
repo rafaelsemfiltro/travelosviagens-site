@@ -21,7 +21,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Quanto custam os passeios em Cancún", "description": "Valores \"a partir de\" dos principais passeios em Cancún e na Riviera Maya, o que está incluído e as taxas que costumam ser cobradas à parte.", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "pt-BR", "url": "https://travelosviagens.com.br/blog/quanto-custam-os-passeios-em-cancun/", "author": {"@type": "Organization", "name": "TravelOS Viagens", "url": "https://travelosviagens.com.br/"}, "publisher": {"@type": "TravelAgency", "@id": "https://travelosviagens.com.br/#agencia", "name": "TravelOS Viagens", "url": "https://travelosviagens.com.br/", "telephone": "+52 56 6645 5261"}, "image": "https://travelosviagens.com.br/img/og-pt.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Quanto custam os passeios em Cancún", "description": "Valores \"a partir de\" dos principais passeios em Cancún e na Riviera Maya, o que está incluído e as taxas que costumam ser cobradas à parte.", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "pt-BR", "url": "https://travelosviagens.com.br/blog/quanto-custam-os-passeios-em-cancun/", "author": [{"@type": "Person", "name": "Rafael Versutti"}, {"@type": "Person", "name": "Leonardo Borges"}], "publisher": {"@type": "TravelAgency", "@id": "https://travelosviagens.com.br/#agencia", "name": "TravelOS Viagens", "url": "https://travelosviagens.com.br/", "telephone": "+52 56 6645 5261"}, "image": "https://travelosviagens.com.br/img/dest-cozumel-lg.webp"}</script>
 <style>
   @font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/fraunces-latin-wght-normal.woff2) format('woff2');}
   @font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url(/fonts/fraunces-latin-wght-italic.woff2) format('woff2');}
@@ -429,6 +429,33 @@
 .tcard span{display:block;font-size:.85rem;color:var(--ink-soft);margin-top:4px;}
 .ptable{width:100%;border-collapse:collapse;margin:10px 0;font-size:.95rem;}
 .ptable th,.ptable td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);}
+.bpost .blead{font-size:1.12rem;color:var(--ink-soft);margin:0 0 18px;}
+.bauthor{display:flex;gap:12px;align-items:center;margin:0 0 22px;}
+.bauthor img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 30%;}
+.bauthor b{display:block;font-size:.95rem;}
+.bauthor span{font-size:.85rem;color:var(--ink-soft);}
+.btoc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:22px 0 8px;}
+.btoc b{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-soft);}
+.btoc ol{margin:8px 0 0;}
+.bbody p,.bbody li{font-size:1.06rem;line-height:1.75;}
+.bbody p{margin:0 0 16px;}
+.bbody h2{font-size:1.45rem;margin:42px 0 8px;scroll-margin-top:80px;}
+.bbody h3{font-size:1.15rem;margin:30px 0 6px;}
+.bbody h3 a{text-decoration:none;}
+.bbody figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:8px;text-align:center;}
+.btip{background:var(--card);border-left:4px solid var(--turq-ink);border-radius:12px;padding:14px 18px;margin:20px 0;}
+.btip b{display:block;margin-bottom:4px;}
+.bcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px;}
+.bcards a{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;}
+.bcards img{display:block;width:100%;height:170px;object-fit:cover;}
+.bcards div{padding:14px 16px;}
+.bcards b{display:block;color:var(--ink);font-size:1.05rem;line-height:1.3;}
+.bcards span{display:block;color:var(--ink-soft);font-size:.9rem;margin-top:6px;}
+.bfig{margin:14px 0 12px;}
+.bfig img{display:block;width:100%;height:clamp(220px,52vw,460px);object-fit:cover;border-radius:18px;background:var(--sand);}
+.pw h3{font-size:1.15rem;margin:30px 0 4px;}
+.pw h3 a{text-decoration:none;}
+.binfo{font-size:.92rem;color:var(--ink-soft);margin-top:6px;}
 .postlist a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;}
 .postlist b{display:block;color:var(--ink);font-size:1.05rem;}
 .postlist span{color:var(--ink-soft);font-size:.9rem;}
@@ -460,11 +487,15 @@
   </div>
 </header>
 <main id="conteudo"><div class="pw">
-<nav class="crumb"><a href="/">Início</a> › <a href="/blog/">Blog</a> › Quanto custam os passeios em Cancún</nav>
-<span class="eyebrow">Guia · atualizado em 06/12/2026</span>
+<article class="bpost">
+<nav class="crumb"><a href="/">Início</a> › <a href="/blog/">Blog</a></nav>
+<span class="eyebrow">Guia de Cancún</span>
 <h1>Quanto custam os passeios em Cancún</h1>
-<p style="color:var(--ink-soft);">Por Rafael e Leo, da TravelOS Viagens. Moramos em Cancún.</p>
+<p class="blead">Valores &quot;a partir de&quot; dos principais passeios em Cancún e na Riviera Maya, o que está incluído e as taxas que costumam ser cobradas à parte.</p>
+<div class="bauthor"><img src="/img/fundadores.webp" width="900" height="840" alt="Rafael e Leo"><div><b>Rafael e Leo</b><span>Brasileiros que moram em Cancún · 6 de dezembro de 2026 · 2 min de leitura</span></div></div>
+<figure class="bfig bcapa"><img src="/img/dest-cozumel-lg.webp" alt="" decoding="async"></figure>
 
+<div class="bbody">
 <p>O preço de um passeio em Cancún muda conforme quatro coisas: <strong>se inclui transporte do hotel</strong>, <strong>se é em grupo ou privativo</strong>, <strong>o que está incluído</strong> (comida, bebida, ingressos) e <strong>a temporada</strong>. Abaixo estão os valores de referência por pessoa, que atualizamos sempre.</p>
 
 <table class="ptable"><thead><tr><th>Passeio</th><th>Duração</th><th>Valor de referência, a partir de (por pessoa)</th></tr></thead><tbody><tr><td><a href="/passeios/chichen-itza/">Chichén Itzá saindo de Cancún</a></td><td>Dia inteiro (cerca de 12 horas)</td><td>US$ 95</td></tr><tr><td><a href="/passeios/isla-mujeres-catamara/">Isla Mujeres de catamarã</a></td><td>Dia inteiro (cerca de 8 horas)</td><td>US$ 59</td></tr><tr><td><a href="/passeios/tulum-cenote-playa-del-carmen/">Tulum, cenote e Playa del Carmen</a></td><td>Dia inteiro</td><td>Consulte</td></tr><tr><td><a href="/passeios/xcaret-xel-ha/">Parques Xcaret e Xel-Há</a></td><td>Dia inteiro</td><td>US$ 129</td></tr><tr><td><a href="/passeios/cozumel-ferry-snorkel/">Cozumel de ferry</a></td><td>Dia inteiro</td><td>Consulte</td></tr><tr><td><a href="/passeios/catamara-cozumel-el-cielo/">Catamarã em Cozumel com El Cielo</a></td><td>Dia inteiro</td><td>US$ 139</td></tr><tr><td><a href="/passeios/jungle-tour-lancha-barco-transparente/">Jungle Tour e barco transparente</a></td><td>Meio dia (cerca de 2h30)</td><td>US$ 59</td></tr><tr><td><a href="/passeios/cenotes-vila-maia/">Cenotes e vila maia</a></td><td>Meio dia</td><td>Consulte</td></tr><tr><td><a href="/passeios/tulum-cenotes-tirolesas/">Tulum, cenotes e tirolesas</a></td><td>Dia inteiro</td><td>US$ 119</td></tr><tr><td><a href="/passeios/akumal-tartarugas-tulum/">Akumal com tartarugas e Tulum</a></td><td>Dia inteiro</td><td>Consulte</td></tr><tr><td><a href="/passeios/coba/">Cobá</a></td><td>Dia inteiro</td><td>Consulte</td></tr><tr><td><a href="/passeios/holbox-punta-mosquito/">Holbox e Punta Mosquito</a></td><td>Dia inteiro</td><td>US$ 85</td></tr><tr><td><a href="/passeios/las-coloradas-rio-lagartos/">Las Coloradas e Río Lagartos</a></td><td>Dia inteiro</td><td>US$ 105</td></tr><tr><td><a href="/passeios/isla-contoy/">Isla Contoy</a></td><td>Dia inteiro</td><td>US$ 129</td></tr><tr><td><a href="/passeios/rio-secreto/">Río Secreto</a></td><td>Meio dia</td><td>US$ 105</td></tr><tr><td><a href="/passeios/atv-tirolesa-cenote/">ATV, tirolesa e cenote</a></td><td>Meio dia</td><td>US$ 179</td></tr><tr><td><a href="/passeios/xoximilco/">Xoximilco</a></td><td>Noite</td><td>US$ 125</td></tr><tr><td><a href="/passeios/joya-cirque-du-soleil/">Joyà, do Cirque du Soleil</a></td><td>Noite</td><td>Consulte</td></tr><tr><td><a href="/passeios/coco-bongo/">Coco Bongo</a></td><td>Noite</td><td>US$ 90</td></tr><tr><td><a href="/passeios/nado-tubarao-baleia/">Nado com tubarão-baleia</a></td><td>Dia inteiro (saída de madrugada)</td><td>Consulte</td></tr><tr><td><a href="/passeios/nado-com-golfinhos/">Nado com golfinhos</a></td><td>Meio dia</td><td>US$ 179</td></tr></tbody></table>
@@ -480,10 +511,12 @@
 </ul>
 
 <p>Quer o valor exato para a sua data? Fale conosco no WhatsApp e mande o dia e o número de pessoas.</p>
-
+</div>
+<h2>Passeios citados neste guia</h2><div class="tgrid"><a class="tcard" href="/passeios/chichen-itza/"><img src="/img/exc-chichen.webp" width="560" height="420" alt="Chichén Itzá saindo de Cancún" loading="lazy"><div><b>Chichén Itzá saindo de Cancún</b><span>Dia inteiro (cerca de 12 horas)</span></div></a><a class="tcard" href="/passeios/isla-mujeres-catamara/"><img src="/img/exc-isla.webp" width="560" height="420" alt="Isla Mujeres de catamarã" loading="lazy"><div><b>Isla Mujeres de catamarã</b><span>Dia inteiro (cerca de 8 horas)</span></div></a><a class="tcard" href="/passeios/tulum-cenote-playa-del-carmen/"><img src="/img/exc-tulum.webp" width="560" height="420" alt="Tulum, cenote e Playa del Carmen" loading="lazy"><div><b>Tulum, cenote e Playa del Carmen</b><span>Dia inteiro</span></div></a><a class="tcard" href="/passeios/xcaret-xel-ha/"><img src="/img/exc-xcaret.webp" width="560" height="420" alt="Parques Xcaret e Xel-Há" loading="lazy"><div><b>Parques Xcaret e Xel-Há</b><span>Dia inteiro</span></div></a><a class="tcard" href="/passeios/cozumel-ferry-snorkel/"><img src="/img/exc-cozumel.webp" width="560" height="420" alt="Cozumel de ferry" loading="lazy"><div><b>Cozumel de ferry</b><span>Dia inteiro</span></div></a><a class="tcard" href="/passeios/catamara-cozumel-el-cielo/"><img src="/img/exc-cielo.webp" width="560" height="420" alt="Catamarã em Cozumel com El Cielo" loading="lazy"><div><b>Catamarã em Cozumel com El Cielo</b><span>Dia inteiro</span></div></a></div>
 <div class="t-box"><div class="pp">Quer ajuda para escolher?</div><div class="sub">Conte quantos dias você tem e quem vai viajar. Respondemos pelo WhatsApp, em português.</div>
 <a class="btn btn-primary" href="https://wa.me/525666455261?text=Ol%C3%A1%21%20Li%20o%20blog%20da%20TravelOS%20e%20quero%20ajuda%20com%20passeios%20em%20Canc%C3%BAn." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
-<p><a href="/passeios/">Ver todos os passeios</a> · <a href="/blog/">Mais guias</a></p>
+<h2>Leia também</h2><div class="postlist"><a href="/blog/melhores-passeios-em-cancun/"><b>Melhores passeios em Cancún: o guia de quem mora aqui</b><span>Os passeios que mais valem a pena em Cancún e na Riviera Maya, separados por perfil: ilhas, ruínas maias, cenotes, parques e noite. Com fotos, valores de referência e o porquê de cada um.</span></a><a href="/blog/roteiro-de-passeios-em-cancun/"><b>Roteiro de passeios em Cancún para 3, 5 e 7 dias</b><span>Como organizar os passeios em Cancún conforme os dias de viagem: sugestões de roteiro para 3, 5 e 7 dias, de quem mora na cidade.</span></a></div>
+</article>
 </div></main>
 <footer>
   <div class="wrap">
