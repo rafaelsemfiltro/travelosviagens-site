@@ -546,7 +546,8 @@ en:["We use measurement cookies (Google Analytics) to understand how the site is
 T=D[L]||D.pt,el=document.getElementById("ck");
 function get(){try{return localStorage.getItem("tv_cookies")}catch(e){return null}}
 function set(v){try{localStorage.setItem("tv_cookies",v)}catch(e){}}
-function load(){if(window.__ga)return;window.__ga=1;var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA;document.head.appendChild(s);
+function origemDoPedido(){if(get()!=="yes")return;var p=new URLSearchParams(location.search);if(p.get("utm_source")!=="google"||p.get("utm_medium")!=="cpc"||p.get("utm_campaign")!=="cancun_passeios_pt"||p.get("utm_content")!=="elcielo")return;document.querySelectorAll("a[href^=\"https://wa.me/525666455261?\"]").forEach(function(a){var link=new URL(a.href),msg=link.searchParams.get("text");if(msg&&msg.endsWith("Vi no site da TravelOS.")){var original=a.getAttribute("href");link.searchParams.set("text",msg.replace("Vi no site da TravelOS.","Vi no anúncio da TravelOS no Google."));a.href=link.href;document.addEventListener("click",function(e){if(e.target.closest("[data-cookie-reset]")||e.target.closest("#ckn"))a.setAttribute("href",original)})}})}
+function load(){origemDoPedido();if(window.__ga)return;window.__ga=1;var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA;document.head.appendChild(s);
 window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA,{anonymize_ip:true});}
 function show(){document.getElementById("ckt").innerHTML=T[0]+' <a href="'+T[4]+'">'+T[3]+'</a>.';document.getElementById("cky").textContent=T[1];document.getElementById("ckn").textContent=T[2];el.classList.add("on")}
 document.getElementById("cky").onclick=function(){set("yes");el.classList.remove("on");load()};
