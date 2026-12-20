@@ -46,7 +46,7 @@
       var s = saidasAbertas.filter(function (x) { return x.id === S.saida; })[0];
       return s ? 'a saída ' + s.rotulo : '';
     }
-    if (S.mes === 'nao_sei') return 'período ainda a definir';
+    if (S.mes === 'nao_sei') return 'ainda em aberto';
     if (!S.mes) return '';
     return MESES[n(S.mes) - 1] + (S.ano ? ' de ' + S.ano : '');
   }
@@ -57,24 +57,16 @@
     return t;
   }
 
-  /* Mensagem curta para a URL do WhatsApp: sem contato, sem idades individuais, sem observações. */
+  /* Mensagem do WhatsApp = resumo completo, pronto para enviar (sem contato e sem observações livres).
+   * A 1ª linha é fixa: a Tavi usa para reconhecer o interesse na excursão. */
   function mensagemWhats() {
-    var partes = ['Olá! Quero entrar na lista de interesse da excursão em grupo para ' + P.destino + ', com saída prevista de ' + P.origem_curta + '.'];
-    partes.push((S.adultos + S.criancas.length > 1 ? 'Somos ' : 'Vou ') + (S.adultos + S.criancas.length > 1 ? pessoasTxt() : 'sozinho(a)') + '.');
-    var pref = [];
-    var per = periodoTxt();
-    if (S.mes === 'nao_sei') pref.push('período ainda em aberto');
-    else if (per) pref.push(per + (S.saida === 'sem_data' && S.flex ? ' (' + LBL.flex[S.flex] + ')' : ''));
-    if (S.aereo) pref.push(LBL.aereo[S.aereo]);
-    if (S.quarto) pref.push(LBL.quarto[S.quarto]);
-    if (pref.length) partes.push('Preferências: ' + pref.join(', ') + '.');
-    partes.push('Podem me avisar quando o roteiro e os valores estiverem definidos?');
-    return partes.join(' ');
+    return 'Olá! Quero entrar na lista de interesse da excursão em grupo para ' + P.destino + ', com saída prevista de ' + P.origem_curta + '.\n\n' +
+      resumo(true) + '\n\nPodem me avisar quando o roteiro e os valores estiverem definidos?';
   }
 
   /* Resumo completo, legível, para copiar (inclui idades e orçamento; não sai na URL). */
-  function resumo() {
-    var L = ['Excursão em grupo: ' + P.titulo_curto, ''];
+  function resumo(paraWhats) {
+    var L = paraWhats ? [] : ['Excursão em grupo: ' + P.titulo_curto, ''];
     L.push('Período: ' + (periodoTxt() || 'a definir') + (S.saida === 'sem_data' && S.mes && S.mes !== 'nao_sei' ? ' (' + LBL.flex[S.flex] + ')' : ''));
     if (S.cidade) L.push('Cidade de origem: ' + S.cidade);
     if (S.chegada) L.push('Até Guarulhos: ' + LBL.chegada[S.chegada]);
@@ -83,8 +75,8 @@
     if (S.criancas.length) L.push('Idades das crianças na viagem: ' + S.criancas.map(function (x) { return x === '' ? '?' : x + ' anos'; }).join(', '));
     L.push('Quarto: ' + (S.quarto ? LBL.quarto[S.quarto] : 'a definir') + (S.quartos ? ' (' + S.quartos + (n(S.quartos) === 1 ? ' quarto)' : ' quartos)') : ''));
     if (S.orc_valor) L.push('Orçamento: ' + (S.orc_moeda === 'BRL' ? 'R$ ' : 'US$ ') + S.orc_valor + (S.orc_base === 'pessoa' ? ' por pessoa' : ' para o grupo todo'));
-    if (S.obs) L.push('Observações: ' + S.obs);
-    L.push('', 'A manifestação de interesse não garante vaga nem gera cobrança.');
+    if (S.obs && !paraWhats) L.push('Observações: ' + S.obs);
+    if (!paraWhats) L.push('', 'A manifestação de interesse não garante vaga nem gera cobrança.');
     return L.join('\n');
   }
 
@@ -251,10 +243,9 @@
       }
       if (!API || (envio.result && (envio.result.ok || envio.result.error))) {
         h += '<div class="xsend"><a class="btn btn-primary xbig" href="' + esc(wa) + '" target="_blank" rel="noopener" data-wa-exc>' + (API && envio.result && envio.result.ok ? 'Continuar no WhatsApp' : 'Enviar meu interesse pelo WhatsApp') + '</a>' +
-          '<p class="xhint">Abrimos o WhatsApp com uma mensagem curta. Ela só chega à nossa equipe quando você tocar em enviar lá.</p>' +
+          '<p class="xhint">O WhatsApp abre com todo o seu pedido já escrito. É só tocar em enviar.' + (S.obs ? ' Suas observações não vão na mensagem automática: se quiser, escreva no WhatsApp.' : '') + '</p>' +
           '<p id="xwa-info" class="xhint" aria-live="polite"></p>' +
-          '<button type="button" class="btn btn-ghost btn-sm" data-act="copy">Copiar resumo completo</button> <span id="xcopy-msg" class="xhint" aria-live="polite"></span>' +
-          '<p class="xhint">O resumo completo traz as idades e o orçamento. Cole no WhatsApp se quiser mandar esses detalhes.</p></div>';
+          '<button type="button" class="btn btn-ghost btn-sm" data-act="copy">Copiar o pedido</button> <span id="xcopy-msg" class="xhint" aria-live="polite"></span></div>';
       }
     }
     h += '<p class="xclear"><button type="button" class="xlink" data-act="clear">Limpar minhas escolhas</button></p>';
@@ -295,7 +286,7 @@
     var b = ev.target.closest('[data-act],[data-go],[data-wa-exc]'); if (!b) return;
     if (b.hasAttribute('data-wa-exc')) {
       var info = document.getElementById('xwa-info');
-      if (info) info.textContent = 'Se o WhatsApp não abriu, use “Copiar resumo completo” e mande para nossa equipe.';
+      if (info) info.textContent = 'Se o WhatsApp não abriu, use “Copiar o pedido” e mande para nossa equipe.';
       return; // o site já mede este clique como whatsapp_click (uma vez)
     }
     if (b.hasAttribute('data-go')) { S.step = n(b.getAttribute('data-go')); save(); return render(true); }
@@ -307,7 +298,7 @@
     if (a === 'back') { S.step = Math.max(1, S.step - 1); save(); return render(true); }
     if (a === 'clear') { T.session.clear(KEY); S = Object.assign({}, blank, { criancas: [] }); contato = { nome: '', meio: 'whatsapp', valor: '', autoriza: false, marketing: false }; envio = { key: null, sig: null, busy: false, result: null }; return render(true); }
     if (a === 'copy') {
-      var txt = resumo(), m = document.getElementById('xcopy-msg');
+      var txt = mensagemWhats() + (S.obs ? '\nObservações: ' + S.obs : ''), m = document.getElementById('xcopy-msg');
       var done = function () { if (m) m.textContent = 'Resumo copiado.'; };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { fallbackCopy(txt); done(); });
       else { fallbackCopy(txt); done(); }

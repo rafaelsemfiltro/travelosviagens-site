@@ -510,7 +510,7 @@
 #exc-app fieldset{border:0;padding:0;margin:18px 0 6px;min-width:0}
 #exc-app legend{font-weight:700;font-size:1.02rem;margin-bottom:8px;padding:0}
 #exc-app label{display:block;font-size:.9rem;font-weight:600;margin:10px 0 0}
-#exc-app input:not([type=radio]):not([type=checkbox]),#exc-app select,#exc-app textarea{display:block;width:100%;margin-top:5px;font:16px Manrope,system-ui,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:46px}
+#exc-app input:not([type=radio]):not([type=checkbox]),#exc-app select,#exc-app textarea{display:block;width:100%;margin-top:5px;font:16px Manrope,system-ui,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:46px}
 #exc-app textarea{min-height:84px;resize:vertical}
 #exc-app [aria-invalid=true]{border-color:#c0392b!important;box-shadow:0 0 0 2px rgba(192,57,43,.15)}
 #exc-app :focus-visible{outline:3px solid rgba(20,86,230,.45);outline-offset:2px}
@@ -521,12 +521,12 @@
 @media(min-width:520px){.xopts{grid-template-columns:1fr 1fr}.xopts-3{grid-template-columns:repeat(3,1fr)}}
 #exc-app .xo{margin:0;font-weight:500}
 .xo input{position:absolute;opacity:0;width:1px;height:1px}
-.xo span{display:flex;align-items:center;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;line-height:1.3}
-.xo input:checked+span{border-color:var(--blue);background:#eef3ff;box-shadow:inset 0 0 0 1px var(--blue);font-weight:700}
+.xo span{display:flex;align-items:center;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;line-height:1.3}
+.xo input:checked+span{border-color:var(--blue);background:rgba(20,86,230,.12);box-shadow:inset 0 0 0 1px var(--blue);font-weight:700}
 .xo input:focus-visible+span{outline:3px solid rgba(20,86,230,.45);outline-offset:2px}
 .xcount{display:grid;grid-template-columns:1fr 46px 40px 46px;align-items:center;gap:6px;padding:10px 0;border-bottom:1px solid var(--line-soft)}
 .xcount output{text-align:center;font-weight:700;font-size:1.1rem}
-.xstep{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.3rem;line-height:1;cursor:pointer;color:var(--blue)}
+.xstep{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:1.3rem;line-height:1;cursor:pointer;color:var(--blue)}
 #exc-app .xage{margin-top:12px}
 #exc-app .xcheck{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin:12px 0 0}
 .xcheck input{width:22px;height:22px;margin-top:1px;flex-shrink:0}
@@ -556,12 +556,21 @@
 .xitem h2{margin:8px 0 4px;font-size:1.15rem}
 .xitem p{margin:0;color:var(--ink-soft);font-size:.93rem}
 @media(min-width:640px){.xitem{grid-template-columns:240px 1fr}.xitem img{height:100%}}
+
+/* contraste dos campos e seletores, também no modo escuro do celular (pedido do Rafael, 20/12) */
+#exc-app,#mv-app{color-scheme:light dark}
+#exc-app select,#mv-app select,#exc-app input,#mv-app input,#exc-app textarea,#mv-app textarea{color:var(--ink)!important;-webkit-text-fill-color:var(--ink);opacity:1!important;font-weight:600}
+#exc-app select option,#mv-app select option{color:var(--ink);background:var(--card)}
+#exc-app ::placeholder,#mv-app ::placeholder{color:var(--ink-soft);-webkit-text-fill-color:var(--ink-soft);opacity:1;font-weight:500}
+.xo span{color:var(--ink);font-weight:600}
+.xnote,.xok,.xfail{color:#1d2433}
+.xnote a,.xok a,.xfail a{color:#1456e6}
 </style><nav class="crumb"><a href="/">Início</a> › Excursões em grupo</nav>
 <span class="eyebrow">Viagens em grupo</span>
 <h1>Excursões em grupo com apoio brasileiro no destino</h1>
 <p>Viagens em grupo com saída do Brasil, organizadas por uma equipe brasileira que mora em Cancún. Entre na lista de interesse da viagem que combina com você e avisamos quando o roteiro e os valores estiverem prontos.</p>
 <div class="xlist"><a class="xitem" href="/excursoes/cancun/"><img src="/img/dest-cancun-lg.webp" width="600" height="400" alt="Praia de areia branca e mar azul-turquesa em Cancún" loading="lazy"><div><span class="xbadge st-form">Em formação</span><h2>Cancún em grupo, com apoio brasileiro no destino</h2><p>Saída prevista de Guarulhos (São Paulo). Datas e valores em definição.</p></div></a></div>
-<p class="xhint">Prefere viajar do seu jeito? <a href="/#pacotes">Veja os pacotes e a viagem sob medida</a>.</p>
+<p class="xhint">Prefere viajar do seu jeito? <a href="/monte-sua-viagem/">Monte sua viagem</a> ou veja os <a href="/#pacotes">pacotes</a>.</p>
 </div></main>
 <footer>
   <div class="wrap">
