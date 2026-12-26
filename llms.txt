@@ -1,15 +1,15 @@
 # TravelOS Viagens
 
-> Agência de viagens brasileira (CNPJ 57.944.150/0001-70, Cadastur ativo) cujos fundadores, Rafael Versutti e Leonardo Borges, moram em Cancún, México. Vende pacotes para Cancún e Riviera Maya (categorias Cancún Livre, Essencial, Conforto e Premium), pacote de lua de mel, viagens sob medida e passeios de um dia na região, com atendimento em português, espanhol e inglês pelo WhatsApp.
+> Agência de viagens brasileira (CNPJ 57.944.150/0001-70, Cadastur ativo) cujos fundadores, Rafael Versutti e Leonardo Borges, moram em Cancún, México. Vende pacotes para Cancún e Riviera Maya (Cancún Livre e Cancún All Inclusive), pacote de lua de mel, viagens sob medida e passeios de um dia na região, com atendimento em português pelo WhatsApp.
 
 ## Páginas
 - [Início (português)](https://travelosviagens.com.br/): pacotes, viagens sob medida, passeios, destinos e contato
 - [Español](https://travelosviagens.com.br/es/)
 - [English](https://travelosviagens.com.br/en/)
-- [Cancún Livre](https://travelosviagens.com.br/pacotes/cancun-livre/): 7 noites no Centro de Cancún, voo saindo de Guarulhos e traslado privativo, a partir de R$ 3.645 por pessoa
-- [Cancún Essencial](https://travelosviagens.com.br/pacotes/cancun-essencial/): 5 ou 7 noites em resort all inclusive na Zona Hoteleira, voo e traslado privativo, a partir de R$ 5.172 por pessoa
-- [Cancún Conforto](https://travelosviagens.com.br/pacotes/cancun-conforto/): resort all inclusive com mais estrutura, voo e traslado privativo, a partir de R$ 6.310 por pessoa
-- [Cancún Premium](https://travelosviagens.com.br/pacotes/cancun-premium/): resort all inclusive de alto padrão, voo e traslado privativo, a partir de R$ 7.666 por pessoa
+- [Cancún Livre](https://travelosviagens.com.br/pacotes/cancun-livre/): 7 noites no Centro de Cancún, voo saindo de Guarulhos e traslado privativo, a partir de R$ 4.645 por pessoa
+- [Cancún All Inclusive](https://travelosviagens.com.br/pacotes/cancun-essencial/): resort all inclusive na Zona Hoteleira, voo saindo de Guarulhos e traslado privativo, a partir de R$ 5.950 por pessoa (6 dias, 2 adultos)
+- [Monte sua viagem](https://travelosviagens.com.br/monte-sua-viagem/): pedido de cotação sob medida (destino, datas, quartos, hotel, aéreo, traslado e passeios), respondido em português pelo WhatsApp
+- [Excursão em grupo para Cancún](https://travelosviagens.com.br/excursoes/cancun/): lista de interesse, saída prevista de Guarulhos, roteiro e valores em definição
 - [Passeios em Cancún](https://travelosviagens.com.br/passeios/): todos os passeios, com o que inclui e valores
 - [Blog](https://travelosviagens.com.br/blog/): guias de passeios, preços e roteiros
 
